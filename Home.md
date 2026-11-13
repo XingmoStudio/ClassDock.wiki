@@ -1,1 +1,1 @@
-Welcome to the ClassDock wiki!
+欢迎来到 ClassDock 的wiki文档!由于没有太多精力去做文档文件，就先使用托管平台自带的wiki文档了，望周知。
