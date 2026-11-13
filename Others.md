@@ -2,8 +2,8 @@
 
 # 打开调试与测试
 
-[点击前往](./DebuggingAndTesting.md)
+[点击前往](https://github.com/XingmoStudio/ClassDock/wiki/DebuggingAndTesting)
 
 # 内部事件
 
-[点击前往](./InternalEvents.md)
+[点击前往](https://github.com/XingmoStudio/ClassDock/wiki/InternalEvents)
